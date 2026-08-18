@@ -1,0 +1,5 @@
+claim_id,claim,citation_id,evidence,page,annotator_a,annotator_b,adjudicated_label,notes
+claim-001,RAG 能改善知识密集任务表现,ref-001,实验组优于基线,8,supported,supported,supported,示例
+claim-002,重排序在所有数据集均有提升,ref-002,三个数据集中的两个有提升,5,partial,unsupported,partial,存在过度概括
+claim-003,该方法完全消除幻觉,ref-003,论文未报告该结论,12,unsupported,unsupported,unsupported,无证据
+claim-004,样本量为1000,ref-004,样本量为500,3,contradicted,contradicted,contradicted,与来源冲突

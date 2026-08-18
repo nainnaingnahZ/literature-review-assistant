@@ -1,0 +1,47 @@
+{
+  "mode": "local_mock_transport",
+  "target_url": "in-process local mock",
+  "warning": "模拟数据只能验证压测工具与客户端开销，不能作为项目真实性能数据。",
+  "levels": [
+    {
+      "concurrency": 50,
+      "request_count": 200,
+      "success_count": 200,
+      "error_count": 0,
+      "success_rate": 1.0,
+      "duration_seconds": 0.582964,
+      "qps": 343.074,
+      "latency_ms": {
+        "average": 91.133,
+        "p50": 77.019,
+        "p95": 102.88,
+        "p99": 549.854,
+        "max": 570.457
+      },
+      "status_counts": {
+        "200": 200
+      },
+      "error_samples": []
+    },
+    {
+      "concurrency": 100,
+      "request_count": 200,
+      "success_count": 200,
+      "error_count": 0,
+      "success_rate": 1.0,
+      "duration_seconds": 1.117991,
+      "qps": 178.892,
+      "latency_ms": {
+        "average": 165.361,
+        "p50": 126.384,
+        "p95": 568.24,
+        "p99": 595.425,
+        "max": 1102.691
+      },
+      "status_counts": {
+        "200": 200
+      },
+      "error_samples": []
+    }
+  ]
+}

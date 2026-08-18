@@ -1,0 +1,4 @@
+question_id,question,knowledge_base_names,relevant_doc_ids,relevant_chunk_ids,notes
+rag-001,什么是检索增强生成？,demo,doc-a,chunk-a2,示例
+rag-002,如何评价向量检索质量？,demo,doc-b,chunk-b1,示例
+rag-003,重排序对召回有什么影响？,demo,doc-c,chunk-c3,示例

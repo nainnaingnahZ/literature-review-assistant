@@ -1,0 +1,5 @@
+project_id,work_id,title,abstract,annotator_a,reason_a,annotator_b,reason_b,adjudicated_label,adjudicated_reason
+demo,work-001,Paper A,Abstract A,included,符合主题,included,符合主题,included,一致纳入
+demo,work-002,Paper B,Abstract B,excluded,研究对象不符,excluded,研究对象不符,excluded,一致排除
+demo,work-003,Paper C,Abstract C,included,方法符合,excluded,结果无关,included,裁决后纳入
+demo,work-004,Paper D,Abstract D,excluded,非实证研究,excluded,非实证研究,excluded,一致排除

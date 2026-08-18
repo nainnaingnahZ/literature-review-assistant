@@ -1,0 +1,4 @@
+{"work_id":"work-001","predicted_label":"included","reason":"相关"}
+{"work_id":"work-002","predicted_label":"included","reason":"边界样本"}
+{"work_id":"work-003","predicted_label":"included","reason":"相关"}
+{"work_id":"work-004","predicted_label":"excluded","reason":"不符合"}
